@@ -24,6 +24,10 @@ Add `--test` for a file that holds tests. To compile every file and run the test
 
 Rattle is a research preview, not maintained and not security audited. Do not rely on it for anything that matters.
 
+## Try it with Rattle
+
+[Run the book code with Rattle: a reader's guide](build-rattle-steps.md) walks through renting a Linux server, getting a compiler, testing the code from both books, and building Rattle yourself. The server costs money until you delete it, and the guide's Rattle steps have not been run yet.
+
 ## License
 
 The example code is Copyright 2026 Ric Johnson and licensed under the [Apache License 2.0](LICENSE). This covers the code in this repository, not the text of the book.
