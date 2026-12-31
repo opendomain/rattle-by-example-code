@@ -1,0 +1,4 @@
+#[never_panics]
+pub fn wraps(n: u8) -> u8 {
+    n.wrapping_add(1)
+}

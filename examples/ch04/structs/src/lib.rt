@@ -1,0 +1,5 @@
+#[derive(Drop, Clone, Copy)]
+pub struct Job {
+    pub owner: u32,
+    pub pages: u8,
+}

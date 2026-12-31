@@ -1,0 +1,8 @@
+pub struct Ticket {
+    pub number: u32,
+}
+
+pub fn redeem(ticket: Ticket) -> u32 {
+    let Ticket { number } = ticket;
+    number
+}

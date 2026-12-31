@@ -1,0 +1,7 @@
+#[total]
+pub fn debit(available: u8, pages: u8) -> u8
+    requires { pages < available + 1 }
+    ensures { result + pages ≡ available }
+{
+    available - pages
+}

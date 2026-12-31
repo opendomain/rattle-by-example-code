@@ -1,0 +1,6 @@
+#[total]
+pub fn half_of_sheets(sheets: u32, copies: u32) -> u32
+    requires { 0 < copies }
+{
+    sheets / copies
+}

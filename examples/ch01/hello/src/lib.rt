@@ -1,0 +1,4 @@
+#[unconfined]
+pub fn greet() {
+    println!("Hello, print shop!");
+}

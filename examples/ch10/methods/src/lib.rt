@@ -1,0 +1,16 @@
+#[derive(Drop)]
+pub struct Account {
+    pages: u32,
+}
+
+impl Account {
+    #[total]
+    pub fn new() -> Account {
+        Account { pages: 0 }
+    }
+
+    #[total]
+    pub fn top_up(&mut self, more: u32) {
+        self.pages = self.pages.saturating_add(more);
+    }
+}
