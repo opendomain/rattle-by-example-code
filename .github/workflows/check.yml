@@ -1,9 +1,0 @@
-name: check
-on: [push, pull_request]
-jobs:
-  rust:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - run: rustup toolchain install 1.100.1 --profile minimal && rustup default 1.100.1
-      - run: sh check.sh

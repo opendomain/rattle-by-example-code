@@ -1,0 +1,849 @@
+{
+ "printed": {
+  "examples/ch01/comments-more.rs": [
+   "100\n// inside a string, this is ordinary text"
+  ],
+  "examples/ch01/comments.rs": [
+   "30"
+  ],
+  "examples/ch01/debug-more.rs": [
+   "[Job { owner: Owner(\"ada\"), state: Waiting, tags: [] }, Job { owner: Owner(\"bo\"), state: Printing { done: 2, of: 9 }, tags: [\"rush\"] }]\nJob {\n    owner: Owner(\n        \"bo\",\n    ),\n    state: Printing {\n        done: 2,\n        of: 9,\n    },\n    tags: [\n        \"rush\",\n    ],\n}\n13"
+  ],
+  "examples/ch01/debug.rs": [
+   "Job { owner: \"ada\", pages: 3 }\nJob {\n    owner: \"ada\",\n    pages: 3,\n}"
+  ],
+  "examples/ch01/display-more.rs": [
+   "[-0.05]\n[   19.99]\n[0.07    ]\n00FF 0x00FF\n4"
+  ],
+  "examples/ch01/display.rs": [
+   "total 12.34\n1: 0.05\n2: 2.50"
+  ],
+  "examples/ch01/formats.rs": [
+   "(0, 0, 0) is 000000 or #000000\n(255, 128, 7) is FF8007 or #FF8007"
+  ],
+  "examples/ch01/hello-more.rs": [
+   "================\n| Corner Print |\n================\nopen from nine to five\n\ntwo\nlines and a\ttab, \"quoted\""
+  ],
+  "examples/ch01/hello.rs": [
+   "Hello, print shop!"
+  ],
+  "examples/ch01/list.rs": [
+   "[]\n[0: ada]\n[0: ada, 1: bo, 2: cy]"
+  ],
+  "examples/ch01/print-more.rs": [
+   "[   0.333]\n[**mid***]\n[------42]\n[+5] [-5]\n[0xff] [0b00000101] [0o100]\n[{}] braces are doubled to print them\nitem      qty   cents\nposter      2     500\nflyer     100    1200\nbadge      10     800"
+  ],
+  "examples/ch01/print.rs": [
+   "ada printed 7 pages\ncyan and magenta, then cyan\n|ada     |   7|0007|\n2.33 euros\nhex 7, binary 00000111"
+  ],
+  "examples/ch01/together.rs": [
+   "CORNER PRINT         \n------------------------------\nposter         2 @ 2.50   5.00\nflyer        100 @ 0.12  12.00\n------------------------------\ntotal                    17.00\n\nLine { what: \"poster\", quantity: 2, each: Cents(250) }"
+  ],
+  "examples/ch02/invariant.rs": [
+   "2"
+  ],
+  "examples/ch02/marks.rs": [
+   "2 0"
+  ],
+  "examples/ch02/panic-or-prove.rs": [
+   "Some(7)\nNone"
+  ],
+  "examples/ch02/prove.rs": [
+   "254"
+  ],
+  "examples/ch02/requires.rs": [
+   "7"
+  ],
+  "examples/ch03/arrays-more.rs": [
+   "len 7 first Some(3) last Some(2)\nlen 2 first Some(9) last Some(2)\nlen 0 first None last None\n[1, 1, 2, 3, 4, 5, 9]\ntrue 25\n[1, 1] [1, 2] [2, 3] \n[1, 1, 2] [3, 4, 5] [9] \n[0, 1, 4, 9, 16, 25]"
+  ],
+  "examples/ch03/arrays.rs": [
+   "5 16 8\nSome(4) None\n[0, 0, 0]"
+  ],
+  "examples/ch03/floats-more.rs": [
+   "true\ninf -inf\ntrue\n[-1.0, 0.0, 2.5, 9.25]\n3\n-3\n3"
+  ],
+  "examples/ch03/floats.rs": [
+   "false\n0.30000000000000004\nfalse"
+  ],
+  "examples/ch03/literals.rs": [
+   "1000280\ntrue\n-3\n-1\ntrue\n0111\n32"
+  ],
+  "examples/ch03/operators-more.rs": [
+   "1250\nNone\n4\n255\n(4, true)\n-2147483648 2147483647\nNone\n1 2\n1048576\n11110000\n-4"
+  ],
+  "examples/ch03/tuples-more.rs": [
+   "Matrix(1.1, 2.1, 1.2, 2.2)\nSome((-2, 9))\nNone\n1 a [true, false] text\ntrue"
+  ],
+  "examples/ch03/tuples.rs": [
+   "12.34 12\n(1, \"two\", '3')"
+  ],
+  "examples/ch04/c-like-more.rs": [
+   "Ok = 200\nMissing = 404\nunknown code 418\n500"
+  ],
+  "examples/ch04/c-like.rs": [
+   "0 5 6"
+  ],
+  "examples/ch04/constants-more.rs": [
+   "420 4\nA3: 420 mm\nA4: 297 mm\nA5: 210 mm"
+  ],
+  "examples/ch04/constants.rs": [
+   "Corner Print: 100"
+  ],
+  "examples/ch04/enums-more.rs": [
+   "added job 0\nadded job 1\ncancelled 0\nno job 0\n[(1, \"bo\", 1)]"
+  ],
+  "examples/ch04/enums.rs": [
+   "printer offline\n2 pages\nrefused: no credit"
+  ],
+  "examples/ch04/linear.rs": [
+   "12"
+  ],
+  "examples/ch04/linked-list-more.rs": [
+   "3, 2, 1, end\n6"
+  ],
+  "examples/ch04/linked-list.rs": [
+   "2"
+  ],
+  "examples/ch04/structs-more.rs": [
+   "Rectangle { top_left: Point { x: 0, y: 297 }, bottom_right: Point { x: 210, y: 0 } }\n62370"
+  ],
+  "examples/ch04/structs.rs": [
+   "Job { owner: 7, pages: 3 } 7\n90"
+  ],
+  "examples/ch04/use.rs": [
+   "waiting\nfinished"
+  ],
+  "examples/ch05/declare-first-more.rs": [
+   "nothing to print\nsmall, surcharge 0\nlarge, surcharge 4"
+  ],
+  "examples/ch05/declare-first.rs": [
+   "large"
+  ],
+  "examples/ch05/freezing-more.rs": [
+   "[10, 20, 30]\n[10, 20, 30, 40]"
+  ],
+  "examples/ch05/freezing.rs": [
+   "5\n6"
+  ],
+  "examples/ch05/mutability-more.rs": [
+   "Counter { jobs: 2 }\n[\"opened\", \"closed\"]\n12 10"
+  ],
+  "examples/ch05/mutability.rs": [
+   "1 1"
+  ],
+  "examples/ch05/shadowing-more.rs": [
+   "20 20 20 10\n8 10"
+  ],
+  "examples/ch05/shadowing.rs": [
+   "inner 84\nouter 42"
+  ],
+  "examples/ch06/aliasing-more.rs": [
+   "200\n[(\"paid\", true)]\n3"
+  ],
+  "examples/ch06/aliasing.rs": [
+   "Ok(2) Err(\"empty job\")"
+  ],
+  "examples/ch06/casting-more.rs": [
+   "127\n127\nErr(TryFromIntError(NegOverflow))\n4294967296\n65\nB\nNone\n1\n2147483647\n1.5"
+  ],
+  "examples/ch06/casting.rs": [
+   "44\n4294967295\n3\n0\ntrue"
+  ],
+  "examples/ch06/inference-more.rs": [
+   "{\"be\": 2, \"not\": 1, \"or\": 1, \"to\": 2}\nOk(42) -7\n[2, 3, 2, 2]"
+  ],
+  "examples/ch06/inference.rs": [
+   "[3] 3"
+  ],
+  "examples/ch06/literals-more.rs": [
+   "200\n3000000000\n65 66\n170141183460469231731687303715884105727 4"
+  ],
+  "examples/ch06/literals.rs": [
+   "1 4 8"
+  ],
+  "examples/ch06/rule-types.rs": [
+   "None\nPercent(25) 750 3221225471"
+  ],
+  "examples/ch07/from-into-more.rs": [
+   "Customer { name: \"ada\" }\nbo\n98.6\n[104, 105]"
+  ],
+  "examples/ch07/from-into.rs": [
+   "5 7\n250"
+  ],
+  "examples/ch07/lossy.rs": [
+   "44 4294967295 3\n2147483647 0\nErr(TryFromIntError(PosOverflow))\ntrue\n4294967295\n16777216"
+  ],
+  "examples/ch07/strings-more.rs": [
+   "210mm by 297mm\n210mm by 297mm\n'210' has no 'x'\n'-1': invalid digit found in string\n'': cannot parse integer from empty string\nOk(true) true"
+  ],
+  "examples/ch07/strings.rs": [
+   "Ok(Job(\"ada\", 3))\nErr(\"no colon\")\nErr(\"number too large to fit in target type\")\n42!"
+  ],
+  "examples/ch07/together.rs": [
+   "A4 12    -> 12 on A4\na3 1     -> 1 on A3\nA5 3     -> no paper called 'A5'\nA4 many  -> bad page count: invalid digit found in string\nA4       -> expected: <paper> <pages>\nA4 70000 -> bad page count: number too large to fit in target type"
+  ],
+  "examples/ch07/try-from-more.rs": [
+   "Ok(Pages(12))\n0: Err(Zero)\n255: Ok(Pages(255))\n256: Err(TooMany(256))\ntrue"
+  ],
+  "examples/ch07/try-from.rs": [
+   "3 pages\nempty job\ntoo long"
+  ],
+  "examples/ch08/blocks.rs": [
+   "96 ()"
+  ],
+  "examples/ch08/expressions-more.rs": [
+   "25 () odd Some(7)"
+  ],
+  "examples/ch09/destructuring.rs": [
+   "1 4\n5 8\n1 then [2, 3]\n9 2\n1 x"
+  ],
+  "examples/ch09/for-more.rs": [
+   "flyer (5)\nposter (6)\n#1 poster\n#0 flyer\nace\nflyer: 2\nposter: 8"
+  ],
+  "examples/ch09/for.rs": [
+   "1 2 3 3 2 1 \n[\"ada\", \"boris\"]"
+  ],
+  "examples/ch09/guards-more.rs": [
+   "origin\ndiagonal at 4\nnear: 2,-3\non an axis, 40 away\nfar"
+  ],
+  "examples/ch09/guards.rs": [
+   "none\n4 is even\n7 is small and odd\n99"
+  ],
+  "examples/ch09/if-else-more.rs": [
+   "100 false: 495\n100 true: 247\n9000 false: 0"
+  ],
+  "examples/ch09/if-else.rs": [
+   "empty small large"
+  ],
+  "examples/ch09/if-let-more.rs": [
+   "ada wants 3\nskipped 'bo'\nskipped 'cy: many'\ndi wants 12"
+  ],
+  "examples/ch09/if-let.rs": [
+   "starts with 7\n3 2 1 None"
+  ],
+  "examples/ch09/let-else.rs": [
+   "bad shape: 'bo'\nbad number for cy\n12"
+  ],
+  "examples/ch09/loop-more.rs": [
+   "2: 2\n15: 3\n49: 7\n97: 97\n******"
+  ],
+  "examples/ch09/loop-proof-more.rs": [
+   "0: 0\n1: 1\n10: 55\n1000: 500500"
+  ],
+  "examples/ch09/loop-proof.rs": [
+   "2"
+  ],
+  "examples/ch09/loop.rs": [
+   "found 1,2\n30"
+  ],
+  "examples/ch09/match-enums.rs": [
+   "nothing paid\ncard 40\ncard refused\nlarge voucher\nblank voucher"
+  ],
+  "examples/ch09/match-more.rs": [
+   "10 25\n20 50\n80 80"
+  ],
+  "examples/ch09/match-refs.rs": [
+   "copied out 4\ndereferenced 4\n11\nSome(\"ada lovelace\")"
+  ],
+  "examples/ch09/match-slices.rs": [
+   "empty\none: 5\npair 1 2\nstarts and ends with 7\n1 and 3 more"
+  ],
+  "examples/ch09/match-structs.rs": [
+   "ada: rejected\nboss: front\nbo: quick colour\ncy: plain"
+  ],
+  "examples/ch09/match-tuples.rs": [
+   "printer is off\nnothing to print\nprinting the last page\nprinting"
+  ],
+  "examples/ch09/match.rs": [
+   "ok\nmoved\nclient error\nother"
+  ],
+  "examples/ch09/together.rs": [
+   "0 Tick: ignored\n 1 Power: Idle\n 2 Start(3): Printing { left: 3 }\n 3 Tick: Printing { left: 2 }\n 4 Jam: Jammed { left: 2 }\n 5 Tick: ignored\n 6 Clear: Printing { left: 2 }\n 7 Tick: Printing { left: 1 }\n 8 Tick: Idle\n 9 Start(0): ignored\n10 Power: Off\npages left: 0"
+  ],
+  "examples/ch09/while-more.rs": [
+   "21\n7\n111"
+  ],
+  "examples/ch09/while.rs": [
+   "1"
+  ],
+  "examples/ch10/anonymity.rs": [
+   "7\nanother type\npressed 2 times\n4"
+  ],
+  "examples/ch10/capture.rs": [
+   "flyer\nflyer\n[1, 2, 2]\nada\n8 7"
+  ],
+  "examples/ch10/closure-params.rs": [
+   "once\n10 [10, 20, 30]"
+  ],
+  "examples/ch10/closures-more.rs": [
+   "true\ntrue Shop { open: true, visitors: 2 }\n6"
+  ],
+  "examples/ch10/closures.rs": [
+   "30\n2\nhello ada"
+  ],
+  "examples/ch10/diverging-more.rs": [
+   "8"
+  ],
+  "examples/ch10/diverging.rs": [
+   "3"
+  ],
+  "examples/ch10/fn-more.rs": [
+   "true\nfalse\n28\n3 jobs, 8 pages"
+  ],
+  "examples/ch10/fn.rs": [
+   "1 2 fizz 4 buzz fizz 7 8 fizz buzz 11 fizz 13 14 fizzbuzz"
+  ],
+  "examples/ch10/higher-order.rs": [
+   "1771 1771\nOPEN!"
+  ],
+  "examples/ch10/input-functions.rs": [
+   "8 5\n[1, 2, 3] [\"A\", \"BB\", \"CCC\"] [Some(1), Some(2), Some(3)]\n42"
+  ],
+  "examples/ch10/methods-more.rs": [
+   "62: true\n59: true\n61: true\n58: false\nSome(59)\n[62, 59, 61]"
+  ],
+  "examples/ch10/methods.rs": [
+   "20 Account { pages: 20 }\n20"
+  ],
+  "examples/ch10/passing-functions.rs": [
+   "20\n11\n13\n80\n[Add(3), Times(10)]"
+  ],
+  "examples/ch10/recursion-depth.rs": [
+   "13 13\n21"
+  ],
+  "examples/ch10/returning-more.rs": [
+   "1 2 1\nnone: 400\nmember: 360\nstaff: 200"
+  ],
+  "examples/ch10/returning.rs": [
+   "6 42 22"
+  ],
+  "examples/ch10/searching.rs": [
+   "Some((\"bo\", 12))\nSome(2)\nSome((\"bo\", 12))\nSome((\"cy\", 1))\nfalse\ntrue\nSome(\"bo\")"
+  ],
+  "examples/ch10/std-closures.rs": [
+   "true\nSome(3)\nSome(2)\n165"
+  ],
+  "examples/ch10/together.rs": [
+   "50  (base 10, minimum 50)\n  900  (base 1000, member 900)\n 1650  (base 2000, member 1800, bulk 1650)"
+  ],
+  "examples/ch11/layout.rs": [
+   "#1 120\n#2 30\n120"
+  ],
+  "examples/ch11/struct-visibility-more.rs": [
+   "true true false\nstudio has 0 free"
+  ],
+  "examples/ch11/struct-visibility.rs": [
+   "Some(Cents { value: 5 })\nNone"
+  ],
+  "examples/ch11/together.rs": [
+   "Some(1) None\nSome(\"job 1: 30 cents\")\nNone\n30"
+  ],
+  "examples/ch11/use-more.rs": [
+   "512 500 80"
+  ],
+  "examples/ch11/use.rs": [
+   "3 jobs"
+  ],
+  "examples/ch11/visibility-more.rs": [
+   "42\nfor the shop only: 1234"
+  ],
+  "examples/ch11/visibility.rs": [
+   "welcome to Corner Print"
+  ],
+  "examples/ch12/api-surface.rs": [
+   "menus (rush) 4\nmenus (rush):4\nA4 A3\ntrue"
+  ],
+  "examples/ch12/build-script.rs": [
+   "cargo::rerun-if-changed=prices.txt\ncargo::rustc-cfg=shop_demo\ncargo::rustc-env=SHOP_NAME=Corner Print\ncargo::warning=using demo prices"
+  ],
+  "examples/ch12/library-more.rs": [
+   "60 cents\norder too large"
+  ],
+  "examples/ch13/cfg-more.rs": [
+   "64-bit unix\njobs/today\nbuilt without optimisation\n1"
+  ],
+  "examples/ch13/cfg.rs": [
+   "linux\ntrue"
+  ],
+  "examples/ch13/crate-attrs.rs": [
+   "no region set\nshop_tools"
+  ],
+  "examples/ch13/custom-cfg.rs": [
+   "live mode"
+  ],
+  "examples/ch13/lints-more.rs": [
+   "3"
+  ],
+  "examples/ch13/lints.rs": [
+   "4"
+  ],
+  "examples/ch13/together.rs": [
+   "checked Totals { jobs: 1, pages: 3 }\nchecked Totals { jobs: 2, pages: 11 }\nchecked Totals { jobs: 3, pages: 12 }\nSome(4)\nline ending: \\n"
+  ],
+  "examples/ch14/associated.rs": [
+   "Some(4)"
+  ],
+  "examples/ch14/bounds.rs": [
+   "5 / 5\nada / \"ada\""
+  ],
+  "examples/ch14/empty-bounds.rs": [
+   "into the green bin"
+  ],
+  "examples/ch14/functions-more.rs": [
+   "12 Some(9) Stack { items: [3, 9] }\nSome(\"a\") None\n(\"one\", 1)"
+  ],
+  "examples/ch14/functions.rs": [
+   "9\nbo\nNone"
+  ],
+  "examples/ch14/implementation.rs": [
+   "[fragile]\n3\n[1]"
+  ],
+  "examples/ch14/multiple-bounds.rs": [
+   "a3 1\na4 3"
+  ],
+  "examples/ch14/newtype-more.rs": [
+   "Some(Age(30)) None\ntrue\nada & bo"
+  ],
+  "examples/ch14/newtype.rs": [
+   "70"
+  ],
+  "examples/ch14/phantom.rs": [
+   "3 4"
+  ],
+  "examples/ch14/reading-signatures.rs": [
+   "b: badge; m: menu mug; p: poster pad\n0: 3 6 9; 1: 1 4 7 10; 2: 2 5 8\nSome(1)\nNone"
+  ],
+  "examples/ch14/the-problem.rs": [
+   "true 3"
+  ],
+  "examples/ch14/together.rs": [
+   "queued a\nqueued b\nqueued c\nno room for d\nmoved 2\n1/3 [\"c\"]\n2/2 [\"a\", \"b\"]"
+  ],
+  "examples/ch14/traits-more.rs": [
+   "Tray { sheets: 50, labels: [\"glossy\"] }"
+  ],
+  "examples/ch14/traits.rs": [
+   "both gone"
+  ],
+  "examples/ch14/units.rs": [
+   "12.5 metres per second"
+  ],
+  "examples/ch15/aliasing.rs": [
+   "0 0 0\nPoint { x: 5, y: 2 }\nPoint { x: 5, y: 2 } Point { x: 6, y: 2 }"
+  ],
+  "examples/ch15/borrowing-more.rs": [
+   "Some(9)\n[6, 18, 4, 100]\n[10, 18, 4, 100]"
+  ],
+  "examples/ch15/borrowing-parser.rs": [
+   "Some(\"=\")\nSome(\"copies\")\ncopies: 3\npaper: A4"
+  ],
+  "examples/ch15/borrowing.rs": [
+   "1 1\n[1, 9]"
+  ],
+  "examples/ch15/coercion.rs": [
+   "Corner Print"
+  ],
+  "examples/ch15/common-errors.rs": [
+   "7 draft 1\n[\"draft 1\", \"draft 2\", \"draft 1\"]\nSome(\"draft 1\")\nSome(\"draft 1\")\n[\"\", \"draft 2\"]"
+  ],
+  "examples/ch15/drop-order.rs": [
+   "first\n  drop password\n  opened\n  drop log line buffer\n  drop never bound\n  in the block\n  drop inner\nend of main\n  drop cursor\n  drop connection\nafter the session\n  drop b\n  drop a"
+  ],
+  "examples/ch15/lifetime-bounds.rs": [
+   "holding 4\nholding \"poster\"\nHolder(4)"
+  ],
+  "examples/ch15/lifetime-functions.rs": [
+   "ada\n2"
+  ],
+  "examples/ch15/lifetime-structs.rs": [
+   "Word(\"print\")\nNumber(3)\nWord(\"posters\")"
+  ],
+  "examples/ch15/lifetimes.rs": [
+   "poster run\nposter"
+  ],
+  "examples/ch15/mutability-move.rs": [
+   "5\n6\ndraft, final"
+  ],
+  "examples/ch15/ownership-more.rs": [
+   "5 5\n[1, 2, 3, 4]\n4\n1\n2"
+  ],
+  "examples/ch15/ownership.rs": [
+   "printing poster\nstill have poster"
+  ],
+  "examples/ch15/partial-moves.rs": [
+   "ada 3\n3"
+  ],
+  "examples/ch15/raii-more.rs": [
+   "working\nwork finished\nOk(())\nwork finished\nErr(\"early exit\")\nunderscore finished\nend of main\nnamed finished"
+  ],
+  "examples/ch15/raii.rs": [
+   "inside\nclosing back\nleaving\nclosing front"
+  ],
+  "examples/ch15/ref.rs": [
+   "(11, 2)"
+  ],
+  "examples/ch15/shared-ownership.rs": [
+   "owners of the order: 2\nAda owes 250\nowners of the order: 1\ncustomer still there: false"
+  ],
+  "examples/ch15/static.rs": [
+   "\"Corner Print\"\n\"owned\"\nCorner"
+  ],
+  "examples/ch15/together.rs": [
+   "true\nada returned camera 2\non the shelf: [Camera { serial: 2 }]\ncamera 1 scrapped\nclosing\ncamera 2 scrapped"
+  ],
+  "examples/ch16/basics-more.rs": [
+   "gig 250 per sheet\nsale (bulk)"
+  ],
+  "examples/ch16/basics.rs": [
+   "printer: ready"
+  ],
+  "examples/ch16/clone.rs": [
+   "flyer 2\nJob { name: \"flyer\", log: 0 }"
+  ],
+  "examples/ch16/common-traits.rs": [
+   "2 true banner\n1 false badges\n3 false menus\nfalse\ntrue"
+  ],
+  "examples/ch16/derive-more.rs": [
+   "1 cy\n2 ada\n2 bo\nJob { priority: 0, owner: \"\" }\nSome(\"bo\")"
+  ],
+  "examples/ch16/derive.rs": [
+   "false true Cents(1)"
+  ],
+  "examples/ch16/disambiguation.rs": [
+   "on screen\non paper"
+  ],
+  "examples/ch16/dispatch.rs": [
+   "square 25\nsheet 630\n8 16"
+  ],
+  "examples/ch16/drop.rs": [
+   "spool 1 cleared\ndone\nspool 2 cleared"
+  ],
+  "examples/ch16/dyn.rs": [
+   "9\n4"
+  ],
+  "examples/ch16/impl-trait.rs": [
+   "0,2,4,6,8"
+  ],
+  "examples/ch16/iterators-more.rs": [
+   "[0, 1, 1, 2, 3, 5, 8, 13, 21, 34]\n[6765, 75025, 832040]\nSome(34)\n92"
+  ],
+  "examples/ch16/iterators.rs": [
+   "[3, 2, 1]\n6"
+  ],
+  "examples/ch16/operators.rs": [
+   "Cents(12)"
+  ],
+  "examples/ch16/own-iterator.rs": [
+   "side 1:  8 |  1\nside 2:  2 |  7\nside 3:  6 |  3\nside 4:  4 |  5\n6\n[16, 14, 12, 10]\ntrue"
+  ],
+  "examples/ch16/returning-dyn.rs": [
+   "8: insert card\n12: good morning\n22: insert card"
+  ],
+  "examples/ch16/supertraits.rs": [
+   "hello from kiosk"
+  ],
+  "examples/ch16/together.rs": [
+   "trim: changed\n  upper: changed\n  wrap at 12: changed\n  trim: as it was\nOPEN LATE ON\nFRIDAYS AND\nSATURDAYS\nwidth was 12"
+  ],
+  "examples/ch17/designators-more.rs": [
+   "4\nCents(5)\n1 == 1 and 2 > 3 is false\ntrue or false is true"
+  ],
+  "examples/ch17/designators.rs": [
+   "price() * 3 = 30\n1 + 1 = 2"
+  ],
+  "examples/ch17/dry-more.rs": [
+   "7 is a u8\n7 is a u32\n-7 is a i64\n7.5 is a f64"
+  ],
+  "examples/ch17/dry.rs": [
+   "add ok\nmul ok"
+  ],
+  "examples/ch17/dsl-more.rs": [
+   "50\n26"
+  ],
+  "examples/ch17/dsl.rs": [
+   "2 x poster\n10 x flyer\ntotal 620"
+  ],
+  "examples/ch17/repeat-more.rs": [
+   "{\"flyer\": 12, \"poster\": 250}\n4\n[0, 0, 0]"
+  ],
+  "examples/ch17/repeat.rs": [
+   "3\n9"
+  ],
+  "examples/ch17/syntax-more.rs": [
+   "0 500 1500\nSome('A') None"
+  ],
+  "examples/ch17/syntax.rs": [
+   "hello"
+  ],
+  "examples/ch17/together.rs": [
+   "ok   line 23: price(0, false) = Some(0)\nok   line 23: price(3, false) = Some(30)\nok   line 23: price(3, true) = Some(75)\nok   line 23: price(u32::MAX, true) = None\n0 failed"
+  ],
+  "examples/ch17/variadics.rs": [
+   "a\nabcd"
+  ],
+  "examples/ch18/abort-unwind.rs": [
+   "cleaning up\ngot 25\ncleaning up\ncaught a panic"
+  ],
+  "examples/ch18/boxing.rs": [
+   "7\ninvalid digit found in string"
+  ],
+  "examples/ch18/combinators-more.rs": [
+   "Some(12): Some(Some(6)) Some(6) Some(12)\nSome(7): Some(None) None None\nNone: None None None\nSome(1)"
+  ],
+  "examples/ch18/combinators.rs": [
+   "Some(40)\nNone\n1\n2\n0\n7"
+  ],
+  "examples/ch18/defaults.rs": [
+   "Some(1) Some(2)\ncomputing a fallback\n1\n1\ncomputing a fallback\nSome(99)\nSome(5)"
+  ],
+  "examples/ch18/early-returns.rs": [
+   "Ok(42)\ntrue\ntrue"
+  ],
+  "examples/ch18/errors-finally.rs": [
+   "\"12\"\n  parsed 12\n  closing the lock\n  closing the file\n  Ok(12)\n\"x\"\n  closing the lock\n  closing the file\n  Err(ParseIntError { kind: InvalidDigit })"
+  ],
+  "examples/ch18/errors-limits.rs": [
+   "Ok(6)\nErr(Empty)\nErr(Copies(4294967295))\nErr(Pages(501))"
+  ],
+  "examples/ch18/errors-retry.rs": [
+   "Ok(3)\nBusy after 4 attempts\nNoPaper after 1 attempts"
+  ],
+  "examples/ch18/failure-report.rs": [
+   "rejected -4, asked for on line 39\n1 1\ncould not load the settings <- invalid digit found in string"
+  ],
+  "examples/ch18/iterating.rs": [
+   "[1, 3]\nstops at the first error: true\n2 good, 1 bad"
+  ],
+  "examples/ch18/multiple.rs": [
+   "12\nempty order\nnot a number"
+  ],
+  "examples/ch18/option-more.rs": [
+   "ada: walked in\nbo: sent by ada\ncy: unknown\ntrue"
+  ],
+  "examples/ch18/option.rs": [
+   "ada\nunknown\nada"
+  ],
+  "examples/ch18/other-question.rs": [
+   "8\nErr(Fault(\"number too large to fit in target type\"))"
+  ],
+  "examples/ch18/panic-more.rs": [
+   "5\nsquare"
+  ],
+  "examples/ch18/panic.rs": [
+   "5"
+  ],
+  "examples/ch18/question-more.rs": [
+   "Some(\"York\") None\nNone"
+  ],
+  "examples/ch18/question.rs": [
+   "Some('p')\nNone"
+  ],
+  "examples/ch18/result-map.rs": [
+   "Ok(42)\ntrue\nOk(20)\nErr(\"bad number: invalid digit found in string\")\n0"
+  ],
+  "examples/ch18/result-more.rs": [
+   "Ok(70)\nErr(NoCredit { short: 20 })\nErr(Closed)\n70"
+  ],
+  "examples/ch18/result.rs": [
+   "Ok(5)\nbad input: invalid digit found in string"
+  ],
+  "examples/ch18/together.rs": [
+   "accepted job 1 (12 pages)\naccepted job 5 (2 pages)\nline 2: 0 pages is out of range\nline 4: not a number\n  because invalid digit found in string\nline 5: job 1 appears twice\nline 6: 300 pages is out of range\nline 7: expected 2 fields, found 3\n2 accepted, 5 rejected, 0"
+  ],
+  "examples/ch18/transpose.rs": [
+   "Ok(None)\nOk(Some(3))\ntrue\nSome(Ok(8))"
+  ],
+  "examples/ch18/which-tool.rs": [
+   "Some(500) None\n1: now 750\nno customer 2\nover the limit of 10000\nSome(750)"
+  ],
+  "examples/ch18/wrapping.rs": [
+   "line 3\ncaused by: invalid digit found in string"
+  ],
+  "examples/ch19/arc-more.rs": [
+   "10\n1"
+  ],
+  "examples/ch19/arc.rs": [
+   "35 2"
+  ],
+  "examples/ch19/box-more.rs": [
+   "16 bytes here\n8 bytes for the box\n16 bytes behind it\nPoint { x: 0.0, y: 0.0 } 0"
+  ],
+  "examples/ch19/box.rs": [
+   "8 64"
+  ],
+  "examples/ch19/custom-keys-more.rs": [
+   "Some(\"menus\")\nMon 14:00 tickets\nTue  9:00 banner"
+  ],
+  "examples/ch19/custom-keys.rs": [
+   "Some(\"ada\") None"
+  ],
+  "examples/ch19/hashmap-more.rs": [
+   "Some(5) None\ntrue\nSome(1)\n{\"ada\": 5, \"cy\": 7}"
+  ],
+  "examples/ch19/hashmap.rs": [
+   "[(\"ada\", 21), (\"bo\", 5)]"
+  ],
+  "examples/ch19/hashset-more.rs": [
+   "duplicate 4\nduplicate 8\n[1]\n[1, 4]\nfalse true"
+  ],
+  "examples/ch19/hashset.rs": [
+   "{\"bo\"} {\"ada\", \"bo\", \"cy\"}"
+  ],
+  "examples/ch19/heaps.rs": [
+   "Some((9, \"menus\"))\nmenus(9) badges(5) flyers(2) \nnext in 5 minutes\nSome(\"boss\") [\"ada\", \"bo\", \"cy\"]"
+  ],
+  "examples/ch19/iterator-toolbox.rs": [
+   "79 Some((\"fri\", 30)) Some(\"tue\") Some(2)\n4 open, 1 closed\n[12, 12, 42, 49, 79]\nwed>tue fri>thu \n[2, 2, 1]\nSome([\"wed\", \"fri\"])\n[(\"fri\", 30), (\"wed\", 30), (\"mon\", 12)]\ntrue"
+  ],
+  "examples/ch19/option-result.rs": [
+   "Ok(3) Some(3)\nNone Some(\"broken\")\n[1, 3]\nNone"
+  ],
+  "examples/ch19/rc-more.rs": [
+   "[\"counter: open\", \"kiosk: open\"]\n3 1\ntrue"
+  ],
+  "examples/ch19/rc.rs": [
+   "2 [10, 25]\n1"
+  ],
+  "examples/ch19/result-or-panic.rs": [
+   "[10, 25, 80]\nplease type a number (invalid digit found in string)"
+  ],
+  "examples/ch19/strings-more.rs": [
+   "CORNER PRINT: NAÏVE CAFÉ\nSome((\"Corner Print\", \" naïve café\"))\nCorner Press: naïve café\ntrue true\nSome(14)\n\"éfac\"\nSome((16, 'ï'))\na-b-c xy"
+  ],
+  "examples/ch19/strings.rs": [
+   "héllo, shop 12 bytes, 11 chars\n[\"héllo\", \"shop\"]\nC:\\jobs [97, 98, 99]"
+  ],
+  "examples/ch19/text-bytes.rs": [
+   "Ok(\"ok\")\ntrue\n3 true\nok true\n[110, 195, 169]\nErr(0)"
+  ],
+  "examples/ch19/text-practice.rs": [
+   "20 bytes, 17 chars\nCrème Brûlée Menu\ncrème br…\nNone\n1. crème\n2. brûlée\n3. menu\n[\"a4\", \"500\", \"white\"]\nSome((\"a4\", \" 500 ,white\"))\na4,500,white"
+  ],
+  "examples/ch19/together.rs": [
+   "Some(650)\nNone\nNone\n[\"A3 white\", \"A4 white\"]\n +100 A3 white\n   +2 cyan toner\n +250 A4 white\n -100 A4 white"
+  ],
+  "examples/ch19/vectors-more.rs": [
+   "0 4\n[9, 1, 4, 1] removed 5\n[1, 4, 9] Ok(1)\n[9, 4] [1]\n[9, 4, 1]\n9;4; now 0"
+  ],
+  "examples/ch19/vectors.rs": [
+   "Some(5) 4\n[2, 4] None"
+  ],
+  "examples/ch19/word-index.rs": [
+   "[1, 2]\n[1]\nNone\n[\"posted\", \"poster\"]"
+  ],
+  "examples/ch20/args.rs": [
+   "usage: price <pages>"
+  ],
+  "examples/ch20/argument-parsing.rs": [
+   "Ok(Price { pages: 3, colour: true })\nErr(\"'x' is not a number\")\nErr(\"unknown command 'fax'\")\nOk(Help)"
+  ],
+  "examples/ch20/atomics.rs": [
+   "4000\n[0, 1, 4, 9, 16]"
+  ],
+  "examples/ch20/channels-more.rs": [
+   "20\n50"
+  ],
+  "examples/ch20/channels.rs": [
+   "got poster\ngot flyer"
+  ],
+  "examples/ch20/child.rs": [
+   "badge\nflyer\ntrue"
+  ],
+  "examples/ch20/ffi.rs": [
+   "4"
+  ],
+  "examples/ch20/file-create.rs": [
+   "first\nsecond\ntrue"
+  ],
+  "examples/ch20/file-io.rs": [
+   "poster\nflyer"
+  ],
+  "examples/ch20/file-open.rs": [
+   "no such file"
+  ],
+  "examples/ch20/filesystem.rs": [
+   "b.txt\nhi"
+  ],
+  "examples/ch20/map-reduce-more.rs": [
+   "6 words\ntrue"
+  ],
+  "examples/ch20/map-reduce.rs": [
+   "31"
+  ],
+  "examples/ch20/path-more.rs": [
+   "Some(\"done/poster.out\")\ntrue\ntrue\n\"/\" \"srv\" \"jobs\" \"poster.final.pdf\""
+  ],
+  "examples/ch20/path.rs": [
+   "Some(\"poster.pdf\")\nSome(\"pdf\")\njobs/2026\njobs/2026/poster.txt"
+  ],
+  "examples/ch20/read-lines.rs": [
+   "line 4 skipped\n14"
+  ],
+  "examples/ch20/safe-writing.rs": [
+   "[]\n[\"flyers 100\", \"posters 2\"]\nSome(\"jobs.txt\")\nSome(\"txt\")\nfalse"
+  ],
+  "examples/ch20/threads-more.rs": [
+   "slow\nquick\n[10, 20, 30]"
+  ],
+  "examples/ch20/threads.rs": [
+   "[1, 4, 9]"
+  ],
+  "examples/ch20/time-basics.rs": [
+   "true\n1h 2m 5s\nNone\nnothing yet: timed out waiting on channel\ntrue\ntrue"
+  ],
+  "examples/ch20/together.rs": [
+   "job 1: 30\njob 2: 60\njob 3: 90\njob 4: 120\njob 5: 150\njob 6: 180\n6 jobs, 630 cents"
+  ],
+  "examples/ch20/wait.rs": [
+   "started\nfinished: true\nSome(3)\ntwo  spaces & no shell"
+  ],
+  "examples/ch22/asm-more.rs": [
+   "0\n1\n3\n64"
+  ],
+  "examples/ch22/asm.rs": [
+   "5"
+  ],
+  "examples/ch22/contract-more.rs": [
+   "[3, 2, 3, 4] true"
+  ],
+  "examples/ch22/contract.rs": [
+   "5"
+  ],
+  "examples/ch22/raw-more.rs": [
+   "2 1\n10 20 30 \ntrue"
+  ],
+  "examples/ch22/raw.rs": [
+   "7"
+  ],
+  "examples/ch22/together.rs": [
+   "Ok(())\nOk(())\nErr(\"c\")\nSome(\"b\")\ndropping a"
+  ],
+  "examples/ch22/unsafe-checks.rs": [
+   "4294967298\nSome(1)\nNone\ngrew: true"
+  ],
+  "examples/ch23/porting.rs": [
+   "Some(3) None"
+  ],
+  "examples/ch23/raw-identifiers.rs": [
+   "1"
+  ],
+  "examples/ch24/documentation-more.rs": [
+   "Some(30) 10"
+  ],
+  "examples/ch24/documentation.rs": [
+   "30"
+  ]
+ },
+ "tests_pass": {
+  "examples/ch12/together.rs": true,
+  "examples/ch21/property.rs": true,
+  "examples/ch21/stand-ins.rs": true,
+  "examples/ch21/together.rs": true,
+  "examples/ch21/unit-more.rs": true,
+  "examples/ch21/unit.rs": true,
+  "examples/ch24/together.rs": true
+ },
+ "modules": [],
+ "must_not_compile": {}
+}

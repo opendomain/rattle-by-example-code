@@ -12,13 +12,15 @@ With Rust 1.100 or later:
 
     rustc --edition 2024 examples/ch01/hello.rs -o /tmp/hello && /tmp/hello
 
-Add `--test` for a file that holds tests. To compile every file and run the tests:
+Add `--test` for a file that holds tests. To compile every file, run the tests and compare what is printed with the book, with Rust 1.100.1:
 
     sh check.sh
 
+The `rust` workflow does this on every push. `BOOK_COMMIT` records the version of the book the expected output was taken from.
+
 ## The Rattle code
 
-**None of the Rattle code here has been compiled or verified.** Expect errors. To try it, clone [Rattle](https://github.com/anthropics/rattle) next to this repository as `../rattle`, check out the commit in `RATTLE_COMMIT`, build the compiler as its guide says, then build a package:
+The `rattle` workflow builds every package here with the compiler commit in `RATTLE_COMMIT` and an unofficial prebuilt copy of the compiler, whose hash is checked. Its latest run is the record of what builds. To try it yourself, clone [Rattle](https://github.com/anthropics/rattle) next to this repository as `../rattle`, check out the commit in `RATTLE_COMMIT`, build the compiler as its guide says, then build a package:
 
     bazel build //examples/ch02/prove
 

@@ -1,0 +1,17 @@
+# Compiles, runs and tests all the Rust code, and compares printed output with the book.
+name: rust
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  RUSTUP_TOOLCHAIN: 1.100.1 # printed compiler messages depend on the version
+jobs:
+  rust:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+      - run: rustup toolchain install 1.100.1 --profile minimal
+      - run: python3 tools/check_all.py

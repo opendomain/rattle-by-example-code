@@ -1,0 +1,23 @@
+# Builds and proves every Rattle package with the pinned compiler.
+name: rattle
+on:
+  push:
+    paths: ["examples/**/*.rt", "examples/**/*.antt", "examples/**/BUILD.bazel", "MODULE.bazel", "RATTLE_COMMIT", "tools/**", ".github/workflows/rattle.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  proof:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          path: book
+      - name: Fetch the pinned Rattle source and compiler
+        run: sh book/tools/ci_setup.sh
+      - name: Allow the Bazel sandbox
+        run: sudo sysctl kernel.apparmor_restrict_unprivileged_userns=0
+      - name: Every example
+        working-directory: book
+        run: python3 tools/check_all.py --rattle
