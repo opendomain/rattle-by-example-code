@@ -15,7 +15,7 @@ Written 31 December 2026. Rattle commit: `3237c1496bb7566637d2bacf51c67d8c984d4e
 3. Then rebuild Rattle from your fork (Step 15).
 4. Run all the same tests again and compare (Step 16).
 
-**What has been tried.** The Rust checks (Step 7 test repo, both books' Rust code, the converted bubble sort) were run while preparing this guide. **Nothing on a rented VM, and nothing involving the Rattle compiler, has been run, and the download in Step 10 has not been fetched or opened.** Treat those commands as a first draft and stop at the first failure.
+**What has been tried.** The Rust checks (Step 7 test repo, both books' Rust code, the converted bubble sort) were run while preparing this guide. **Nothing on a rented VM has been run.** The books' Rattle code has since been built with the compiler from Step 10 in GitHub Actions (1 January 2027), which is not the same as following this guide. Treat these commands as a first draft and stop at the first unexpected failure.
 
 **Where you type:** `[PC]` is your own computer, `[VM]` is the rented server, `[WEB]` is a browser.
 
@@ -312,7 +312,7 @@ cat ~/out/published/summary.txt
 ```
 It takes several hours. Stay in `tmux`.
 
-**Expect failures.** None of the book code has ever been compiled. A `FAIL` is a result to read, not a reason to stop. The logs are in `~/out/published/logs/`.
+**A `FAIL` is a result to read**, not a reason to stop. The books' code passed in GitHub Actions on 1 January 2027, but the Rattle repository's own tests and the converted bubble sort have not been tried there. The logs are in `~/out/published/logs/`.
 
 - Some examples are meant to fail: those with `broken` in the name, and `examples/ch04/hole`. The checks count them as passing only when they fail with the expected message, so every `FAIL` line is unexpected.
 - `book-rattle` covers the print shop, its checkpoints, its tests, the optimized build and the proof controls. Its log ends with a PASS or FAIL line for each one.
@@ -320,7 +320,6 @@ It takes several hours. Stay in `tmux`.
   ```
   build --@rules_rust//rust/toolchain/channel=nightly
   ```
-- The print shop has proofs on and only one written by hand, so unproved goals are expected. To find compile errors first, set `proved = False` in `printshop/BUILD.bazel`, then set it back.
 
 **Experiment now**, if you want to: change the examples or fix a failure, and run the script again. Keep a copy of your changes; the server will be deleted.
 
