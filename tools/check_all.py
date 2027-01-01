@@ -72,16 +72,33 @@ def print_shop():
             check(code == 0, f"{name}: {' '.join(command[:2])}", out + err)
         print(f"{name} tested", flush=True)
 
+# Packages that are meant to fail, and what the failure must say. "rejected": the code compiles and
+# its proof fails. "refused": the compiler does not accept the code at all.
+CONTROLS = {
+    "examples/ch02/debit_broken": ("rejected", "args.pages ≤ args.available"),
+    "examples/ch02/caller_weak": ("rejected", "goal debit-requires"),
+    "examples/ch04/hole": ("refused", "this hole needs"),
+    "examples/ch07/bounds_broken": ("rejected", "goal share-ends"),
+    "examples/ch08/ticket_broken": ("refused", "a value that can't be dropped is lost here"),
+    "examples/ch10/bounds_broken": ("rejected", "goal share-ends"),
+    "examples/ch12/hostile": ("rejected", "goal returns"),
+    "examples/ch13/recurse_broken": ("rejected", "goal print_all-smaller"),
+}
+
 def rattle_packages():
     for build in sorted((ROOT / "examples").glob("*/*/BUILD.bazel")):
         package = build.parent.relative_to(ROOT).as_posix()
         target = f"//{package}:{build.parent.name}"
-        broken = build.parent.name.endswith("_broken")
         code, out, err = sh(["bazel", "build", target], ROOT, timeout=5400)
-        if broken:   # it counts only if the code itself compiles
-            compiled, o, e = sh(["bazel", "build", "--output_groups=code", target], ROOT, timeout=5400)
-            check(compiled == 0 and code not in (0, 124), f"{package} compiles and its proof is rejected", out + err + o + e)
-            print(err[err.find("error"):][:900], flush=True)    # show what was rejected, and why
+        if package in CONTROLS:
+            kind, text = CONTROLS[package]
+            ok = code not in (0, 124) and text in out + err
+            if kind == "rejected":   # it counts only if the code itself compiles
+                compiled, o, e = sh(["bazel", "build", "--output_groups=code", target], ROOT, timeout=5400)
+                ok, out, err = ok and compiled == 0, out + o, err + e
+            check(ok, f"{package} is {kind} with '{text}'", out + err)
+        elif build.parent.name.endswith("_broken"):
+            check(False, f"{package} is meant to fail but has no expected message in CONTROLS")
         else:
             check(code == 0, f"{package} builds with its proofs", out + err)
         print(f"{package} done", flush=True)

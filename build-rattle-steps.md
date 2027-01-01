@@ -284,15 +284,12 @@ run rattle-hello        "$R" bash -c 'echo hello | bazel run //tests/programs/ca
 run rattle-all-tests    "$R" bazel test --define checked=off //...
 run rattle-compiler     "$R" bazel test //compiler:proved //compiler:verdicts
 
-run rbe-rust            "$W/rattle-by-example-code" sh check.sh
-run book-rust           "$W/rattle-book-code/printshop/rust-app" cargo test
-
-for repo in rattle-book-code rattle-by-example-code; do
-    for p in $(cd "$W/$repo" && find examples -name BUILD.bazel -printf '%h\n' | sort); do
-        run "$repo-$(echo "$p" | tr / _)" "$W/$repo" bazel build "//$p/..."
-    done
-done
-run printshop-rattle    "$W/rattle-book-code/printshop/rattle-app" sh scripts/check.sh
+# Each of these checks the expected failures too: a broken example passes only if it
+# fails with the message the book names, and any other failure is a FAIL.
+run book-rust           "$W/rattle-book-code" python3 tools/check_all.py
+run book-rattle         "$W/rattle-book-code" python3 tools/verify.py --any-compiler
+run rbe-rust-rattle     "$W/rattle-by-example-code" python3 tools/check_all.py --rattle
+run printshop-script    "$W/rattle-book-code/printshop/rattle-app" sh scripts/check.sh
 
 run r2r-bubble-rust     "$R/ports/bubble" bash -c 'rustc --edition 2024 -o /tmp/bubble src/main.rs && /tmp/bubble'
 run r2r-bubble-rattle   "$R" bash -c 'bazel build //ports/bubble && diff <(./bazel-bin/ports/bubble/bubble) <(/tmp/bubble)'
@@ -303,6 +300,7 @@ grep -hE '^//[^ ]+ .*(PASSED|FAILED|TIMEOUT|FLAKY|NO STATUS)' "$O"/logs/rattle-*
     awk '{ for (i = 2; i <= NF; i++) if ($i ~ /^(PASSED|FAILED|TIMEOUT|FLAKY|NO)$/) { print $1, $i; break } }' |
     sort > "$O/bazel-tests.txt"
 echo "done: $(grep -c ^PASS "$O/summary.txt") passed, $(grep -c ^FAIL "$O/summary.txt") failed"
+! grep -q ^FAIL "$O/summary.txt"    # exit with an error if anything failed
 EOF
 ```
 
@@ -316,7 +314,8 @@ It takes several hours. Stay in `tmux`.
 
 **Expect failures.** None of the book code has ever been compiled. A `FAIL` is a result to read, not a reason to stop. The logs are in `~/out/published/logs/`.
 
-- Folders with `broken` in the name are meant to fail.
+- Some examples are meant to fail: those with `broken` in the name, and `examples/ch04/hole`. The checks count them as passing only when they fail with the expected message, so every `FAIL` line is unexpected.
+- `book-rattle` covers the print shop, its checkpoints, its tests, the optimized build and the proof controls. Its log ends with a PASS or FAIL line for each one.
 - If every book package fails on a missing nightly Rust feature, add this line to that repository's `.bazelrc` and run the script again:
   ```
   build --@rules_rust//rust/toolchain/channel=nightly
