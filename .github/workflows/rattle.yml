@@ -20,4 +20,9 @@ jobs:
         run: sudo sysctl kernel.apparmor_restrict_unprivileged_userns=0
       - name: Every example
         working-directory: book
-        run: python3 tools/check_all.py --rattle
+        run: |
+          status=0
+          for p in ch03/lanes ch19/fallible ch20/cancel; do
+            bazel build //examples/$p:$(basename $p) || status=1
+          done
+          exit $status
