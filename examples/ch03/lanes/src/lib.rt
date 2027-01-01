@@ -1,0 +1,7 @@
+//! Four additions at once. A lane of integers wraps, so the operator has no goal.
+use std::simd::Simd;
+
+#[total]
+pub fn add_lanes(a: [u8; 4], b: [u8; 4]) -> [u8; 4] {
+    (Simd::from_array(a) + Simd::from_array(b)).to_array()
+}
