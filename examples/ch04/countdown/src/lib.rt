@@ -1,0 +1,29 @@
+//! A field can keep a value the code no longer has. `Seen` takes no space.
+use std::cell::Seen;
+
+#[derive(Drop)]
+pub struct Countdown {
+    start: Seen<u32>,
+    left: u32,
+    ghost within: { left ≤ start.1 },
+}
+
+impl Countdown {
+    #[total]
+    pub fn new(pages: u32) -> Countdown {
+        Countdown { start: Seen::of(&pages), left: pages }
+    }
+
+    /// One page printed. The count never rises above where it started.
+    #[total]
+    pub fn tick(&mut self) {
+        if 0 < self.left {
+            self.left -= 1;
+        }
+    }
+
+    #[total]
+    pub fn left(&self) -> u32 {
+        self.left
+    }
+}
