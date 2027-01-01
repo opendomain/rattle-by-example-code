@@ -1,6 +1,6 @@
 # Run the book code with Rattle: a reader's guide
 
-For readers of *Proven Code: Learning Rattle and Formal Verification* and *[Rattle by Example](https://opendomain.github.io/rattle-by-example/)*. It takes you from nothing to testing both books' code on a rented Linux server, then building Rattle yourself.
+For readers of *Proven Code: Formal Verification with Rattle* and *[Rattle by Example](https://opendomain.github.io/rattle-by-example/)*. It takes you from nothing to testing both books' code on a rented Linux server, then building Rattle yourself.
 
 **Short on time or money?** To only try the book code, do Steps 1 to 13 and then Step 18. That skips the 4 to 6 hour build and the second test round.
 
