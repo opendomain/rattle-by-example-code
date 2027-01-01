@@ -1,0 +1,18 @@
+//! Numbers at their edges, with each answer chosen by the code.
+
+/// Division has two inputs with no answer: 0, and the smallest number by -1.
+#[total]
+pub fn quotient(total: i32, parts: i32) -> Option<i32> {
+    total.checked_div(parts)
+}
+
+/// A shift of 8 or more on a `u8` is an error with `<<`. This one wraps the amount.
+#[total]
+pub fn rotate_in(bits: u8, by: u32) -> u8 {
+    bits.wrapping_shl(by)
+}
+
+#[total]
+pub fn next_ticket(last: u8) -> u8 {
+    last.wrapping_add(1)
+}

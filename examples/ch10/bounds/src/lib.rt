@@ -1,0 +1,16 @@
+//! A mark that depends on the arguments.
+
+/// It may panic, but only for no jobs. It ends if there is at least one.
+pub fn share(pages: u32, jobs: u32) -> u32
+    panics_only_if { jobs ≡ 0 }
+    total_if { 0 < jobs }
+{
+    assert!(0 < jobs);
+    pages / jobs
+}
+
+/// A total caller has to show that the condition holds. Here 4 is not 0.
+#[total]
+pub fn per_quarter(pages: u32) -> u32 {
+    share(pages, 4)
+}

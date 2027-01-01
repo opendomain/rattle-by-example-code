@@ -1,0 +1,10 @@
+//! One crate, two kinds of file. `old.rs` is in the Rust dialect and states nothing.
+//! This file is plain Rattle, so it can promise something about what it returns.
+mod old;
+
+pub fn billed(pages: &[u32]) -> u32
+    ensures { result < 101 }
+{
+    let count = old::page_count(pages);
+    if count < 100 { count } else { 100 }
+}

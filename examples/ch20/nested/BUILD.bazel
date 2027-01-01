@@ -1,0 +1,7 @@
+load("@rattle//bazel:rules.bzl", "rattle_binary")
+
+rattle_binary(name = "nested", deps = [
+    "@rattle//library/access",
+    "@rattle//library/os",
+    "@rattle//library/std",
+])

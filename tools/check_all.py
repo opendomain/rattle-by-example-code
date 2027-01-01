@@ -81,6 +81,7 @@ def rattle_packages():
         if broken:   # it counts only if the code itself compiles
             compiled, o, e = sh(["bazel", "build", "--output_groups=code", target], ROOT, timeout=5400)
             check(compiled == 0 and code not in (0, 124), f"{package} compiles and its proof is rejected", out + err + o + e)
+            print(err[err.find("error"):][:900], flush=True)    # show what was rejected, and why
         else:
             check(code == 0, f"{package} builds with its proofs", out + err)
         print(f"{package} done", flush=True)

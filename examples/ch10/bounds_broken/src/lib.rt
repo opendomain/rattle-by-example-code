@@ -1,0 +1,16 @@
+//! The same function, with a caller that cannot show its condition.
+
+/// It may panic, but only for no jobs. It ends if there is at least one.
+pub fn share(pages: u32, jobs: u32) -> u32
+    panics_only_if { jobs ≡ 0 }
+    total_if { 0 < jobs }
+{
+    assert!(0 < jobs);
+    pages / jobs
+}
+
+/// A total caller has to show that the condition holds. Nothing says that `jobs` is not 0.
+#[total]
+pub fn per_job(pages: u32, jobs: u32) -> u32 {
+    share(pages, jobs)
+}
